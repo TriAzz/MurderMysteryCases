@@ -53,32 +53,32 @@ export const cases: Case[] = [
   {
     id: 'dead-end-hallway',
     title: 'Dead-End Hallway',
-    subtitle: 'A murder. A vanishing killer. An impossible alibi.',
+    subtitle: 'A murder trial. A dead end. A story that does not hold up.',
     difficulty: 'Intermediate',
     status: 'Open',
     summary:
-      'A man is found stabbed in a corporate office hallway. The only witness claims the killer fled into a dead-end corridor — yet when the hallway was searched, it was completely empty. No killer. No weapon. No mask. The witness is now the prime suspect. But is the truth really that simple?',
+      'In court, Clara Higgins stands accused of a hallway murder at Caldwell & Associates. The prosecution relies on a dramatic eyewitness account, but the defense argues that the witness is unreliable and that the real killer was someone else entirely. The jury must decide whether Clara is guilty or being framed.',
 
     story: [
-      `Detective's Log — Tuesday, 10:42 PM. The call came in just as I was finishing a cold cup of coffee at my desk. A stabbing at the Caldwell & Associates building downtown, fourth floor. I arrived to find the corridor already taped off and a pair of uniformed officers looking uncertain about what to do next.`,
+      `Court convened at 9:00 AM in Department 12. I took my seat in the jury box as the clerk read the charge against Clara Higgins: murder in connection with the stabbing of Arthur Pendelton inside the Caldwell & Associates building downtown. The prosecution promised a clean story. The defense promised a liar on the stand.`,
 
-      `The fourth floor of the Caldwell building is a long, straight main hallway lined with office doors and the occasional potted fern — the kind of corporate décor that is meant to suggest life but never quite manages it. About two-thirds of the way down this hallway, a perpendicular side corridor branches off to the right. It is short, poorly lit by a single flickering overhead tube, and it leads nowhere. A dead end. The only features of this side corridor are two doors facing each other: Storage Room A on the left and Storage Room B on the right.`,
+      `The hallway at issue was described to the court in exacting detail. It is a long, straight main corridor lined with office doors and the occasional potted fern. About two-thirds of the way down, a perpendicular side hallway branches off to the right. It is short, poorly lit by a single flickering overhead tube, and it leads nowhere. A dead end. The only features of the side corridor are two doors facing each other: Storage Room A on the left and Storage Room B on the right.`,
 
-      `Arthur Pendelton, 44, a mid-level accounts manager, was found face-down on the floor of the main hallway, approximately six feet from the entrance to the side corridor. He had been stabbed once, deeply, in the back. The paramedics had already confirmed there was nothing they could do. His briefcase lay open beside him, papers scattered. His reading glasses were still on his face, one lens cracked.`,
+      `Arthur Pendelton, 44, a mid-level accounts manager, was found face-down on the floor of the main hallway, approximately six feet from the entrance to the side corridor. He had been stabbed once, deeply, in the back. His briefcase lay open beside him, papers scattered. His reading glasses were still on his face, one lens cracked.`,
 
-      `Standing near the body, wrapped in a paper cup of water and a borrowed jacket from one of the officers, was Clara Higgins — a marketing executive who works on the same floor. She was visibly distressed. Her mascara had run, and she kept pressing her fingers to her lips as though trying to hold something in. She told me she had been working late to finish a client presentation and had been the first to find Arthur.`,
+      `Standing near the body and represented as the defendant, Clara Higgins — a marketing executive who works on the same floor — testified that she had been working late to finish a client presentation and had been the first to find Arthur. She was visibly distressed, and her description of the killer would become the centerpiece of the prosecution's case.`,
 
       `Nearby, sitting stiffly on a bench outside the elevator lobby, was Daniel Vance — a young man, perhaps 24 or 25, with wire-rimmed glasses and an expensive-looking camera hanging around his neck. He introduced himself as a freelance photojournalist who had been commissioned to photograph the building's architecture for a design magazine. He had been in the building since early evening. He was pale and kept adjusting his glasses with his right hand, the camera resting in the crook of his right arm.`,
 
-      `The third person on scene was Marcus Thorne, the building's night security guard — a broad-shouldered man in his late forties with close-cropped grey hair and the kind of stillness that comes from years of watching and waiting. He was stationed at the entrance to the side corridor, arms crossed, refusing to let anyone pass. He told me he was preserving the scene.`,
+      `The third person on scene was Marcus Thorne, the building's night security guard — a broad-shouldered man in his late forties with close-cropped grey hair and the kind of stillness that comes from years of watching and waiting. He was stationed at the entrance to the side corridor, arms crossed, refusing to let anyone pass. He told the court he had been preserving the scene.`,
 
-      `I examined the side corridor myself. Marcus stepped aside without a word. The hallway was narrow — perhaps four feet wide — and smelled faintly of cleaning fluid and old cardboard. Storage Room B was unlocked and cluttered: filing cabinets, stacked chairs, a broken office fan, several boxes of holiday decorations. Storage Room A was also unlocked, and noticeably more sparse — a mop, a bucket, a shelf of cleaning supplies, and bare concrete walls. As I paced the length of both rooms, something nagged at me. Storage Room A felt smaller than B. Not dramatically, but measurably. I stood in the doorway of each and compared the depth. A was definitely shorter.`,
+      `The prosecution's timeline made a point of the dead-end hallway itself. Storage Room B was unlocked and cluttered: filing cabinets, stacked chairs, a broken office fan, several boxes of holiday decorations. Storage Room A was also unlocked, and noticeably more sparse — a mop, a bucket, a shelf of cleaning supplies, and bare concrete walls. As the exhibits were introduced, something nagged at me. Storage Room A felt smaller than B. Not dramatically, but measurably.`,
 
-      `I also noticed, near the entrance of the main hallway, a spilled paper cup of coffee on the floor — not near Arthur's body, but closer to the elevator bank, as though someone had been startled and dropped it while rushing. The coffee had already spread into a wide, dark stain. None of the three people present admitted to dropping it. I also found, snagged on the arm of a chair near the hallway's water cooler, a small torn piece of blue fabric — perhaps from a scarf or a coat. No one present was wearing blue.`,
+      `I also noticed, near the entrance of the main hallway, a spilled paper cup of coffee on the floor — not near Arthur's body, but closer to the elevator bank, as though someone had been startled and dropped it while rushing. The coffee had already spread into a wide, dark stain. None of the people present admitted to dropping it. I also found, snagged on the arm of a chair near the hallway's water cooler, a small torn piece of blue fabric — perhaps from a scarf or a coat. No one present was wearing blue.`,
 
-      `Clara's account was the most dramatic. She told me she had been walking back from the printer room when she turned the corner and saw it: a figure in a dark mask, standing over Arthur, pulling a knife free. She was certain the killer was right-handed — she could see the hand clearly in the light from the overhead panel. The killer saw her, hesitated for a fraction of a second, then bolted down the side corridor. Clara screamed. Marcus appeared from the far end of the main hallway, and Daniel came from the direction of the elevator lobby. Clara pointed them toward the side corridor and told them the killer had gone in. Marcus took charge immediately, telling Daniel to come with him. Together, they went in to search. They came out a few minutes later saying the corridor was completely empty. No person, no mask, no knife.`,
+      `Clara's account was the most dramatic. She told the court she had been walking back from the printer room when she turned the corner and saw it: a figure in a dark mask, standing over Arthur, pulling a knife free. She was certain the killer was right-handed — she could see the hand clearly in the light from the overhead panel. The killer saw her, hesitated for a fraction of a second, then bolted down the side corridor. Clara screamed. Marcus appeared from the far end of the main hallway, and Daniel came from the direction of the elevator lobby. Clara pointed them toward the side corridor and told them the killer had gone in. Marcus took charge immediately, telling Daniel to come with him. Together, they went in to search. They came out a few minutes later saying the corridor was completely empty. No person, no mask, no knife.`,
 
-      `Because of this apparent impossibility — a killer who vanished into a dead-end corridor — the responding officers quickly concluded that Clara must be lying. She became the prime suspect. But as I stood in that narrow side hallway, looking at the slightly-too-small Storage Room A, I was not so sure.`,
+      `Because of this apparent impossibility — a killer who vanished into a dead-end corridor — the responding officers quickly concluded that Clara must be lying. She became the defendant. But as the evidence came in, the jury was not being asked to decide whether a hallway could hide a body. We were being asked whether the story itself was the lie.`,
     ],
 
     characters: [
@@ -92,11 +92,11 @@ export const cases: Case[] = [
       },
       {
         name: 'Clara Higgins',
-        role: 'Prime Suspect',
+        role: 'Defendant',
         description:
-          'Marketing executive at Caldwell & Associates. Age 38. Found near the body. Claims to have witnessed the murder.',
+          'Marketing executive at Caldwell & Associates. Age 38. On trial for the murder of Arthur Pendelton and claiming to have witnessed the killer.',
         details:
-          'Clara has worked at Caldwell for six years. She is well-regarded professionally, though she and Arthur were known to have had a tense exchange in the break room two weeks prior — the subject of which no one seems to know. She was working late on a client presentation and says she had no reason to harm Arthur. She is insistent that she saw a masked figure commit the murder and that the killer fled into the side corridor. She appeared genuinely shaken at the scene, though the officers noted she was the only person present without a clear alibi for the minutes immediately before the body was discovered.',
+          'Clara has worked at Caldwell for six years. She is well-regarded professionally, though she and Arthur were known to have had a tense exchange in the break room two weeks prior — the subject of which no one seems to know. She was working late on a client presentation and says she had no reason to harm Arthur. She is insistent that she saw a masked figure commit the murder and that the killer fled into the side corridor. She appeared genuinely shaken on the stand, though the prosecution argues she was the only person present without a clear alibi for the minutes immediately before the body was discovered.',
       },
       {
         name: 'Marcus Thorne',
@@ -112,14 +112,14 @@ export const cases: Case[] = [
         description:
           'Freelance photojournalist. Age 24. Commissioned to photograph the building for an architectural design feature.',
         details:
-          'Daniel is a recent journalism graduate. He arrived at the building earlier in the evening, signed in at the lobby desk, and spent several hours photographing the building\'s common areas. He carries a high-end DSLR camera and a canvas shoulder bag. He appeared nervous throughout the investigation — fidgeting with his glasses, tapping his camera, signing his witness statement with his right hand. He was cooperative but gave short, careful answers.',
+          'Daniel is a recent journalism graduate. He arrived at the building earlier in the evening, signed in at the lobby desk, and spent several hours photographing the building\'s common areas. He carries a high-end DSLR camera and a canvas shoulder bag. He appeared nervous throughout the trial — fidgeting with his glasses, tapping his camera, signing his witness statement with his right hand. He was cooperative but gave short, careful answers.',
       },
     ],
 
     testimonies: [
       {
         speaker: 'Clara Higgins',
-        role: 'Prime Suspect',
+        role: 'Defendant',
         transcript: `"I was coming back from the printer room — it's at the far end of the floor, past the side corridor. I had a stack of papers under my arm. I turned the corner and I saw them. A person in a black mask, crouched over Arthur. They were pulling the knife out. I could see their hand clearly in the light — their right hand. They looked up at me and then they just ran. Straight into the side hallway. I ran to Arthur. I could see he was — I knew it was bad. Then Marcus came from one end of the hall and Daniel from the other. I told them the killer went into the side hall. Marcus took Daniel and they went in. They came back out and said there was no one there. I don't understand it. I know what I saw."`,
       },
       {
@@ -149,7 +149,7 @@ export const cases: Case[] = [
         title: "Daniel Vance's Camera",
         tag: 'PHYSICAL',
         description:
-          'A professional-grade DSLR camera belonging to Daniel Vance. Found hanging around his neck at the time of the investigation.',
+          'A professional-grade DSLR camera belonging to Daniel Vance. Found hanging around his neck at the time of the trial.',
         detail:
           'The photo gallery contains 34 images: exterior shots, lobby architecture, corridor perspectives. File numbering runs IMG_0001 through IMG_0041, then resumes at IMG_0044. Camera metadata shows the two missing files were removed at 10:38 PM.',
       },
@@ -202,25 +202,27 @@ export const cases: Case[] = [
     accusation: [
       {
         id: 'q1',
-        question: 'Who is the killer?',
+        question: 'How do you find Clara Higgins?',
         options: [
-          'Clara Higgins',
-          'Marcus Thorne',
-          'Daniel Vance',
-          'An unidentified fifth party',
+          'Guilty of premeditated first degree murder',
+          'Guilty of unplanned second degree murder',
+          'Guilty of unintentional third degree murder',
+          'Not guilty by reason of self defense',
+          'Not guilty by reason of didn\'t do it',
         ],
-        correctIndex: 2,
+        correctIndex: 4,
       },
       {
         id: 'q2',
-        question: "What was the killer's primary goal during the incident?",
+        question: 'Who, if there was one, was the accomplice?',
         options: [
-          'To silence Arthur before the audit',
-          'To frame Clara Higgins for murder',
-          'Deletion of the photographs',
-          'To steal the building\'s architectural plans',
+          'Marcus Thorne',
+          'Daniel Vance',
+          'Clara Higgins',
+          'Arthur Pendelton',
+          'Nobody',
         ],
-        correctIndex: 2,
+        correctIndex: 0,
       },
       {
         id: 'q3',
@@ -235,15 +237,15 @@ export const cases: Case[] = [
       },
     ],
 
-    solution: `The killer is Daniel Vance — or rather, the person posing as Daniel Vance.
+    solution: `Clara Higgins is not guilty. The killer is Daniel Vance — or rather, the person posing as Daniel Vance.
 
 The real Daniel Vance was the true target of the crime, not Arthur Pendelton. Arthur's murder in the main hallway was staged as a crisis to draw Daniel into the side corridor — or Arthur simply encountered the killer preparing the trap and had to be silenced.
 
-The killer had previously constructed a hidden space behind a false wall inside Storage Room A. This accounts for the discrepancy between the official blueprints — which show both rooms as identical in size — and the noticeably smaller physical dimensions of Room A as observed during the investigation.
+The killer had previously constructed a hidden space behind a false wall inside Storage Room A. This accounts for the discrepancy between the official blueprints — which show both rooms as identical in size — and the noticeably smaller physical dimensions of Room A as observed in court.
 
 After stabbing Arthur, the killer retreated behind the false wall. When Marcus Thorne led the real Daniel into the side corridor, the killer ambushed him, killed him, and concealed his body behind the false wall. The killer then changed into Daniel's clothing, took his camera, and walked out of the corridor alongside Marcus — impersonating the journalist.
 
-The handedness discrepancy is the key. The security footage from the lobby shows the real Daniel Vance signing in with his left hand. The "Daniel" present during the investigation used his right hand for everything. The killer is right-handed — which perfectly matches Clara's description of the masked figure she saw stabbing Arthur.
+The handedness discrepancy is the key. The security footage from the lobby shows the real Daniel Vance signing in with his left hand. The "Daniel" present in court used his right hand for everything. The killer is right-handed — which perfectly matches Clara's description of the masked figure she saw stabbing Arthur.
 
 The deleted photographs are the second pillar of the case. The real Daniel, a journalist by instinct, managed to photograph the killer or the hidden wall before he was killed. The impostor had to delete those images immediately.
 

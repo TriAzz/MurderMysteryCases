@@ -57,19 +57,19 @@ export default function Home() {
             className="text-xs uppercase tracking-[0.3em] text-amber-400 mb-3 animate-fade-slide"
             style={{ fontFamily: "'Courier Prime', monospace", animationDelay: "0ms" }}
           >
-            Classified Dossiers
+            Courtroom Dockets
           </p>
           <h1
             className="text-5xl md:text-7xl font-black leading-none text-foreground mb-4 animate-fade-slide"
             style={{ fontFamily: "'Playfair Display', Georgia, serif", animationDelay: "60ms" }}
           >
-            The Case Files
+            The Trial Files
           </h1>
           <p
             className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed animate-fade-slide"
             style={{ fontFamily: "'Lora', Georgia, serif", animationDelay: "120ms" }}
           >
-            Every case is a locked room. Every locked room has a key. Select a file and begin your investigation.
+            Every case is a trial. Every trial has a flaw. Select a docket and decide the verdict.
           </p>
         </div>
       </section>
@@ -81,7 +81,7 @@ export default function Home() {
             className="text-2xl font-bold text-foreground"
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
-            Active Investigations
+            Active Trials
           </h2>
           <div
             className="text-xs uppercase tracking-widest text-muted-foreground"
@@ -156,7 +156,7 @@ export default function Home() {
                   <div className="mt-6 flex items-center gap-2 text-amber-400 text-sm font-medium group-hover:gap-3 transition-all duration-200">
                     <BookOpen className="w-4 h-4" />
                     <span style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
-                      Open the Case File
+                      Open the Docket
                     </span>
                     <span className="ml-auto text-lg leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-200">→</span>
                   </div>

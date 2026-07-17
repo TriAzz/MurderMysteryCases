@@ -1,6 +1,6 @@
 // ============================================================
 // CasePage — Noir Dossier Design
-// Tabbed investigation interface: Story, Characters, Testimony, Evidence, Accusation
+// Tabbed courtroom interface: Story, Characters, Testimony, Evidence, Accusation
 // ============================================================
 
 import { useState, useEffect } from "react";
@@ -29,7 +29,7 @@ function StoryTab({ story }: { story: string[] }) {
           className="stamp text-amber-400 text-xs"
           style={{ fontFamily: "'Courier Prime', monospace" }}
         >
-          Detective's Log
+          Court Record
         </span>
       </div>
       <div className="space-y-6">
@@ -57,6 +57,7 @@ function CharactersTab({ characters }: { characters: Case["characters"] }) {
 
   const roleColor: Record<string, string> = {
     Victim: "text-red-400 border-red-400",
+    Defendant: "text-orange-400 border-orange-400",
     "Prime Suspect": "text-orange-400 border-orange-400",
     "Witness — Security Guard": "text-blue-400 border-blue-400",
     "Witness — Photojournalist": "text-blue-400 border-blue-400",
@@ -70,7 +71,7 @@ function CharactersTab({ characters }: { characters: Case["characters"] }) {
           className="text-xs uppercase tracking-widest text-muted-foreground mb-4"
           style={{ fontFamily: "'Courier Prime', monospace" }}
         >
-          Persons of Interest
+          Parties to the Case
         </p>
         <ul className="space-y-1">
           {characters.map((c, i) => (
@@ -200,7 +201,7 @@ function EvidenceTab({ evidence }: { evidence: Case["evidence"] }) {
           className="text-xs uppercase tracking-widest text-muted-foreground mb-4"
           style={{ fontFamily: "'Courier Prime', monospace" }}
         >
-          Evidence Log
+          Exhibit List
         </p>
         <ul className="space-y-2">
           {evidence.map((e, i) => (
@@ -319,7 +320,7 @@ function EvidenceTab({ evidence }: { evidence: Case["evidence"] }) {
               className="text-muted-foreground text-sm"
               style={{ fontFamily: "'Lora', Georgia, serif" }}
             >
-              Select an item from the evidence log to examine it.
+              Select an exhibit from the list to review it.
             </p>
           </div>
         )}
@@ -362,14 +363,14 @@ function AccusationTab({ accusation, solution }: { accusation: Case["accusation"
             className="stamp text-amber-400 text-xs"
             style={{ fontFamily: "'Courier Prime', monospace" }}
           >
-            Official Accusation
+            Jury Verdict
           </span>
         </div>
         <p
           className="text-sm text-muted-foreground leading-relaxed"
           style={{ fontFamily: "'Lora', Georgia, serif" }}
         >
-          You have reviewed the evidence. Now make your accusation. Answer each question carefully — you will only get one submission.
+          You have reviewed the exhibits. Now return your verdict. Answer each question carefully — you will only get one submission.
         </p>
       </div>
 
